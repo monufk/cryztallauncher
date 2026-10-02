@@ -12,7 +12,7 @@
   "server_port": 25565,
   "ram_default_gb": 6,
 
-  "microsoft_client_id": "",
+  "microsoft_client_id": "f88cdb84-07b3-4843-b3f7-aa7a0c5ce1b8",
   "allow_offline": false,
 
   "font": "Georgia"
