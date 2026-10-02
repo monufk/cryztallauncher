@@ -1,0 +1,19 @@
+{
+  "server_name": "CryztalCraft",
+  "folder_name": "cryztalcraft",
+  "minecraft_version": "1.20.1",
+  "forge_version": "47.3.0",
+
+  "drive_folder_id": "PEGA_AQUI_EL_ID_DE_TU_CARPETA_DE_DRIVE",
+  "drive_api_key": "PEGA_AQUI_TU_API_KEY_DE_GOOGLE",
+  "strict_folders": ["mods"],
+
+  "server_ip": "",
+  "server_port": 25565,
+  "ram_default_gb": 6,
+
+  "microsoft_client_id": "",
+  "allow_offline": false,
+
+  "font": "Georgia"
+}
